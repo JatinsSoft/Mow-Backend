@@ -1,0 +1,63 @@
+*.swp
+*.*~
+project.lock.json
+.DS_Store
+*.pyc
+nupkg/
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# Visual Studio
+.vs/
+
+# Fleet
+.fleet/
+
+# Code Rush
+.cr/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+msbuild.log
+msbuild.err
+msbuild.wrn
+<<<<<<< HEAD
+/src/MealsOnWheels.API/appsettings.Production.json
+
+=======
+/src/IRM.Data/Migrations
+/src/IRM.API/Properties/PublishProfiles/FolderProfile.pubxml
+/src/IRM.API/Properties/PublishProfiles/IRM_PublishProfile.pubxml
+/src/IRM.API/.config/dotnet-tools.json
+/src/MOW.API/appsettings.Development.json
+/src/MealsOnWheels.API/Properties/PublishProfiles
+/src/MealsOnWheels.API/Properties/ServiceDependencies/mowcompassnz-backendApi - Web Deploy
+/src/MealsOnWheels.API/Properties/ServiceDependencies
+/src/MealsOnWheels.API/appsettings.Production.json
+/src/MealsOnWheels.API/appsettings.Production.json
+/src/MealsOnWheels.CronJob/Properties/PublishProfiles
+/src/MealsOnWheels.CronJob/Properties/ServiceDependencies/mowsubscriptioncronjob - Zip Deploy
+/src/MealsOnWheels.CronJob/Properties/serviceDependencies.mowsubscriptioncronjob - Zip Deploy.json
+/src/MealsOnWheels.API/appsettings.Production.json
+/src/MealsOnWheels.API/appsettings.Development.json
+>>>>>>> b0ac141fd21e4aec64be6dfa605426eee54e3d89

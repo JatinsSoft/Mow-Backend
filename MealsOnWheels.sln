@@ -1,0 +1,59 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32630.192
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MealsOnWheels.API", "src\MealsOnWheels.API\MealsOnWheels.API.csproj", "{4A0D4835-04C5-46DA-9561-9DF2E50B645E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MealsOnWheels.Business", "src\MealsOnWheels.Business\MealsOnWheels.Business.csproj", "{943CEF3E-CA97-493C-AB53-E1506DE1CE01}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MealsOnWheels.Data", "src\MealsOnWheels.Data\MealsOnWheels.Data.csproj", "{7C49EA09-2A64-4C56-9EFA-1658DB918499}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MealsOnWheels.Shared", "src\MealsOnWheels.Shared\MealsOnWheels.Shared.csproj", "{FA16F2C5-5DD8-4F3A-B8B3-FC7E29869A96}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MealsOnWheels.Tests", "src\MealsOnWheels.Tests\MealsOnWheels.Tests.csproj", "{3C075499-BFB4-402B-B98E-8509934FB4F1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{1B191E20-D1CC-4B8E-ACDE-7204DC4ACA91}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MealsOnWheels.CronJob", "src\MealsOnWheels.CronJob\MealsOnWheels.CronJob.csproj", "{D2000D53-B21E-494C-BF12-3142273067F7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A0D4835-04C5-46DA-9561-9DF2E50B645E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A0D4835-04C5-46DA-9561-9DF2E50B645E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A0D4835-04C5-46DA-9561-9DF2E50B645E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A0D4835-04C5-46DA-9561-9DF2E50B645E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{943CEF3E-CA97-493C-AB53-E1506DE1CE01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{943CEF3E-CA97-493C-AB53-E1506DE1CE01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{943CEF3E-CA97-493C-AB53-E1506DE1CE01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{943CEF3E-CA97-493C-AB53-E1506DE1CE01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C49EA09-2A64-4C56-9EFA-1658DB918499}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C49EA09-2A64-4C56-9EFA-1658DB918499}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C49EA09-2A64-4C56-9EFA-1658DB918499}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C49EA09-2A64-4C56-9EFA-1658DB918499}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FA16F2C5-5DD8-4F3A-B8B3-FC7E29869A96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA16F2C5-5DD8-4F3A-B8B3-FC7E29869A96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA16F2C5-5DD8-4F3A-B8B3-FC7E29869A96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA16F2C5-5DD8-4F3A-B8B3-FC7E29869A96}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C075499-BFB4-402B-B98E-8509934FB4F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C075499-BFB4-402B-B98E-8509934FB4F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C075499-BFB4-402B-B98E-8509934FB4F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C075499-BFB4-402B-B98E-8509934FB4F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D2000D53-B21E-494C-BF12-3142273067F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2000D53-B21E-494C-BF12-3142273067F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2000D53-B21E-494C-BF12-3142273067F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2000D53-B21E-494C-BF12-3142273067F7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {07F678B9-E39D-4506-A4F9-554DCDDC6E78}
+	EndGlobalSection
+EndGlobal
